@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="430" viewBox="0 0 720 430">
+  <defs>
+    <filter id="wobble" x="-10%" y="-12%" width="120%" height="124%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.028 0.076" numOctaves="2" seed="211"/>
+      <feDisplacementMap in="SourceGraphic" scale="3.8"/>
+    </filter>
+  </defs>
+  <rect width="720" height="430" fill="#fff"/>
+  <style>
+    .en, .zh {
+      fill: none;
+      stroke: #101010;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      filter: url(#wobble);
+    }
+    .en { stroke-width: 5.2; }
+    .zh { stroke-width: 6.8; }
+  </style>
+
+  <!-- About -->
+  <g class="en" transform="translate(70 68)">
+    <!-- A -->
+    <g transform="rotate(-7)">
+      <path d="M 2 88 C 17 48, 33 15, 51 -18"/>
+      <path d="M 51 -18 C 63 19, 77 52, 92 88"/>
+      <path d="M 26 44 C 43 39, 59 41, 75 43"/>
+    </g>
+
+    <!-- b -->
+    <g transform="translate(104 -5) rotate(6)">
+      <path d="M 10 -19 C 5 18, 13 49, 8 86"/>
+      <path d="M 10 31 C 27 17, 56 21, 67 40 C 81 64, 60 89, 31 86 C 14 84, 7 72, 8 58"/>
+    </g>
+
+    <!-- o -->
+    <g transform="translate(190 10) rotate(-6)">
+      <path d="M 7 34 C 18 9, 57 11, 70 32 C 85 57, 63 83, 34 80 C 9 78, -7 58, 7 34"/>
+    </g>
+
+    <!-- u -->
+    <g transform="translate(274 8) rotate(5)">
+      <path d="M 7 13 C 3 37, 3 63, 13 76 C 27 94, 54 82, 62 61"/>
+      <path d="M 65 14 C 61 36, 61 57, 62 81"/>
+    </g>
+
+    <!-- t -->
+    <g transform="translate(358 -2) rotate(-8)">
+      <path d="M 33 -14 C 29 18, 32 52, 27 86"/>
+      <path d="M 12 21 C 35 16, 60 18, 82 20"/>
+    </g>
+  </g>
+
+  <!-- 关于我 -->
+  <g class="zh" transform="translate(56 194)">
+    <!-- 关 -->
+    <g transform="rotate(-1)">
+      <path d="M 58 28 C 66 43, 72 55, 78 69"/>
+      <path d="M 134 25 C 124 43, 113 58, 101 72"/>
+      <path d="M 43 86 C 79 80, 119 83, 160 78"/>
+      <path d="M 31 124 C 72 118, 122 121, 172 115"/>
+      <path d="M 99 82 C 95 116, 82 142, 49 168"/>
+      <path d="M 102 116 C 122 146, 146 169, 176 186"/>
+    </g>
+
+    <!-- 于 -->
+    <g transform="translate(174 -3) rotate(2)">
+      <path d="M 31 34 C 72 28, 120 31, 161 26"/>
+      <path d="M 47 84 C 83 78, 120 81, 153 76"/>
+      <path d="M 101 29 C 101 73, 100 118, 96 166"/>
+      <path d="M 96 166 C 86 158, 76 152, 66 145"/>
+    </g>
+
+    <!-- 我 -->
+    <g transform="translate(320 -8) rotate(-1)">
+      <path d="M 86 16 C 66 27, 45 35, 24 42"/>
+      <path d="M 48 63 C 85 57, 127 58, 168 52"/>
+      <path d="M 92 24 C 90 67, 90 120, 85 171"/>
+      <path d="M 23 105 C 70 98, 130 98, 191 91"/>
+      <path d="M 50 126 C 39 140, 27 151, 15 160"/>
+      <path d="M 121 67 C 132 108, 153 142, 188 164"/>
+      <path d="M 174 100 C 155 127, 130 151, 98 169"/>
+      <path d="M 151 24 C 164 34, 176 45, 185 57"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.npm-cache/
+preview-dev.log
+preview-dev-error.log
+build-output.log

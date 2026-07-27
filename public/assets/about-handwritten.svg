@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270">
+  <defs>
+    <filter id="wobble" x="-12%" y="-16%" width="124%" height="132%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.036 0.092" numOctaves="2" seed="101"/>
+      <feDisplacementMap in="SourceGraphic" scale="5.1"/>
+    </filter>
+  </defs>
+  <rect width="760" height="270" fill="#fff"/>
+  <style>
+    .ink {
+      fill: none;
+      stroke: #101010;
+      stroke-width: 5.6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      filter: url(#wobble);
+    }
+  </style>
+
+  <!-- hand-drawn rainy cloud icon -->
+  <g class="ink" transform="translate(38 54) scale(0.58)">
+    <path d="M 24 91
+      C 12 70, 27 47, 56 47
+      C 68 20, 96 5, 130 8
+      C 154 10, 175 20, 187 36
+      C 209 24, 243 25, 265 39
+      C 280 36, 299 43, 309 57
+      C 326 80, 315 111, 287 122
+      C 268 130, 246 128, 230 122
+      C 206 142, 164 149, 119 145
+      C 82 141, 61 133, 52 122
+      C 39 126, 29 118, 24 91"/>
+    <path d="M 75 167 C 72 188, 72 209, 72 229"/>
+    <path d="M 128 161 C 126 190, 124 215, 122 241"/>
+    <path d="M 190 163 C 188 184, 186 204, 184 225"/>
+    <path d="M 244 162 C 243 183, 242 202, 241 222"/>
+    <path d="M 43 180 C 41 193, 40 205, 38 218"/>
+    <path d="M 279 177 C 279 189, 278 201, 277 212"/>
+  </g>
+
+  <g class="ink" transform="translate(245 102)">
+    <!-- A -->
+    <g transform="rotate(-7)">
+      <path d="M 2 88 C 17 48, 33 15, 51 -18"/>
+      <path d="M 51 -18 C 63 19, 77 52, 92 88"/>
+      <path d="M 26 44 C 43 39, 59 41, 75 43"/>
+    </g>
+
+    <!-- b -->
+    <g transform="translate(104 -5) rotate(6)">
+      <path d="M 10 -19 C 5 18, 13 49, 8 86"/>
+      <path d="M 10 31 C 27 17, 56 21, 67 40 C 81 64, 60 89, 31 86 C 14 84, 7 72, 8 58"/>
+    </g>
+
+    <!-- o -->
+    <g transform="translate(190 10) rotate(-6)">
+      <path d="M 7 34 C 18 9, 57 11, 70 32 C 85 57, 63 83, 34 80 C 9 78, -7 58, 7 34"/>
+    </g>
+
+    <!-- u -->
+    <g transform="translate(274 8) rotate(5)">
+      <path d="M 7 13 C 3 37, 3 63, 13 76 C 27 94, 54 82, 62 61"/>
+      <path d="M 65 14 C 61 36, 61 57, 62 81"/>
+    </g>
+
+    <!-- t -->
+    <g transform="translate(358 -2) rotate(-8)">
+      <path d="M 33 -14 C 29 18, 32 52, 27 86"/>
+      <path d="M 12 21 C 35 16, 60 18, 82 20"/>
+    </g>
+  </g>
+</svg>

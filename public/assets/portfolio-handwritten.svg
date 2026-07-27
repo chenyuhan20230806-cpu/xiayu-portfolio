@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="260" viewBox="0 0 1340 260">
+  <defs>
+    <filter id="wobble" x="-8%" y="-12%" width="116%" height="124%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.031 0.083" numOctaves="2" seed="71"/>
+      <feDisplacementMap in="SourceGraphic" scale="4.2"/>
+    </filter>
+  </defs>
+  <rect width="1340" height="260" fill="#fff"/>
+  <style>
+    .ink {
+      fill: none;
+      stroke: #101010;
+      stroke-width: 5.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      filter: url(#wobble);
+    }
+  </style>
+
+  <g class="ink" transform="translate(86 108)">
+    <!-- p -->
+    <g transform="rotate(-4)">
+      <path d="M 3 96 C -2 58, 6 24, 8 -14"/>
+      <path d="M 9 5 C 27 -9, 63 -2, 68 18 C 75 44, 48 58, 10 48"/>
+    </g>
+
+    <!-- o -->
+    <g transform="translate(86 6) rotate(4)">
+      <path d="M 7 34 C 19 10, 55 10, 69 31 C 85 55, 64 82, 35 80 C 10 78, -6 57, 7 34"/>
+    </g>
+
+    <!-- r -->
+    <g transform="translate(168 7) rotate(-3)">
+      <path d="M 3 79 C -1 50, 7 26, 10 7"/>
+      <path d="M 10 25 C 21 10, 40 6, 55 12"/>
+    </g>
+
+    <!-- t -->
+    <g transform="translate(236 0) rotate(3)">
+      <path d="M 28 84 C 23 49, 31 18, 33 -14"/>
+      <path d="M 12 20 C 33 16, 59 18, 78 21"/>
+    </g>
+
+    <!-- f -->
+    <g transform="translate(316 -1) rotate(-4)">
+      <path d="M 43 86 C 37 43, 46 7, 54 -19"/>
+      <path d="M 54 -19 C 66 -30, 84 -25, 88 -12"/>
+      <path d="M 23 20 C 45 16, 69 18, 91 20"/>
+    </g>
+
+    <!-- o -->
+    <g transform="translate(418 5) rotate(5)">
+      <path d="M 7 34 C 19 10, 55 10, 69 31 C 85 55, 64 82, 35 80 C 10 78, -6 57, 7 34"/>
+    </g>
+
+    <!-- l -->
+    <g transform="translate(506 -3) rotate(-3)">
+      <path d="M 18 -16 C 13 17, 18 50, 12 83"/>
+      <path d="M 12 83 C 25 78, 38 77, 49 81"/>
+    </g>
+
+    <!-- i -->
+    <g transform="translate(566 9) rotate(4)">
+      <path d="M 25 -10 C 31 -14, 39 -13, 43 -8"/>
+      <path d="M 35 21 C 31 41, 34 61, 29 80"/>
+    </g>
+
+    <!-- o -->
+    <g transform="translate(626 5) rotate(-3)">
+      <path d="M 7 34 C 19 10, 55 10, 69 31 C 85 55, 64 82, 35 80 C 10 78, -6 57, 7 34"/>
+    </g>
+
+    <!-- @ -->
+    <g transform="translate(738 22) rotate(3) scale(0.78)">
+      <path d="M 58 29 C 42 11, 12 20, 5 45 C -2 71, 17 94, 48 94 C 76 94, 97 75, 98 49 C 99 19, 76 -2, 45 0 C 13 2, -9 27, -7 60 C -4 96, 22 116, 57 113 C 80 111, 99 99, 111 79"/>
+      <path d="M 58 31 C 45 21, 27 29, 25 48 C 23 67, 40 77, 56 67 C 69 59, 70 41, 58 31"/>
+      <path d="M 65 35 C 61 46, 60 57, 62 68"/>
+    </g>
+  </g>
+
+  <!-- 下雨: reused from the approved title style -->
+  <g class="ink" transform="translate(915 64) scale(0.78)">
+    <g transform="rotate(-5)">
+      <path d="M -13 41 C 31 36, 83 43, 139 31"/>
+      <path d="M 63 34 C 61 67, 70 110, 59 171"/>
+      <path d="M 75 88 C 87 95, 104 109, 121 126"/>
+    </g>
+
+    <g transform="translate(176 -11) rotate(4)">
+      <path d="M -9 39 C 35 34, 91 39, 158 28"/>
+      <path d="M 15 64 C 55 57, 105 60, 138 55"/>
+      <path d="M 15 60 C 10 99, 17 137, 16 174"/>
+      <path d="M 141 55 C 148 94, 143 136, 135 170"/>
+      <path d="M 76 31 C 80 82, 74 128, 76 172"/>
+      <path d="M 45 84 C 48 93, 48 101, 47 111"/>
+      <path d="M 109 82 C 111 92, 110 101, 108 113"/>
+      <path d="M 45 126 C 48 136, 48 145, 46 155"/>
+      <path d="M 109 125 C 111 135, 110 146, 107 158"/>
+    </g>
+  </g>
+</svg>

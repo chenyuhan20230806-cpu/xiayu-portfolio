@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="340" viewBox="0 0 500 340">
+  <defs>
+    <filter id="wobble" x="-12%" y="-14%" width="124%" height="128%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.034 0.088" numOctaves="2" seed="149"/>
+      <feDisplacementMap in="SourceGraphic" scale="4.6"/>
+    </filter>
+  </defs>
+  <style>
+    .ink {
+      fill: none;
+      stroke: #101010;
+      stroke-width: 4.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      filter: url(#wobble);
+    }
+    .thin {
+      fill: none;
+      stroke: #101010;
+      stroke-width: 2.7;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      filter: url(#wobble);
+      opacity: 0.8;
+    }
+    .shade {
+      fill: #f2f2ee;
+      stroke: none;
+      filter: url(#wobble);
+    }
+    .umbrella-drop {
+      animation: umbrella-drop 4.2s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: 52% 84%;
+    }
+    .ripples {
+      animation: ripple-pulse 4.2s ease-out infinite;
+      transform-box: fill-box;
+      transform-origin: 52% 64%;
+    }
+    @keyframes umbrella-drop {
+      0% { transform: translateY(-9px) rotate(-1.2deg); }
+      24% { transform: translateY(0) rotate(0.7deg); }
+      33% { transform: translateY(-2px) rotate(-0.3deg); }
+      43% { transform: translateY(0) rotate(0deg); }
+      100% { transform: translateY(0) rotate(0deg); }
+    }
+    @keyframes ripple-pulse {
+      0% { opacity: 0.45; transform: scaleX(0.96) scaleY(0.92); }
+      22% { opacity: 0.55; transform: scaleX(0.98) scaleY(0.96); }
+      34% { opacity: 0.95; transform: scaleX(1.07) scaleY(1.04); }
+      58% { opacity: 0.35; transform: scaleX(1.15) scaleY(1.08); }
+      100% { opacity: 0.55; transform: scaleX(1) scaleY(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .umbrella-drop,
+      .ripples {
+        animation: none;
+      }
+    }
+  </style>
+
+  <g transform="translate(44 52)">
+    <g class="ripples">
+      <path class="thin" d="M 43 190 C 76 169, 121 164, 166 171 C 202 177, 241 176, 276 167 C 316 157, 350 164, 375 184"/>
+      <path class="thin" d="M 25 211 C 82 232, 146 229, 202 219 C 262 209, 320 215, 384 205"/>
+      <path class="thin" d="M 73 205 C 111 213, 146 211, 181 204"/>
+      <path class="thin" d="M 225 196 C 262 188, 302 188, 338 196"/>
+      <path class="thin" d="M 98 179 C 132 171, 165 173, 197 180"/>
+      <path class="thin" d="M 271 178 C 298 171, 326 174, 351 184"/>
+      <path class="thin" d="M 12 184 C 17 171, 28 160, 43 153"/>
+      <path class="thin" d="M 385 166 C 399 173, 407 184, 411 197"/>
+    </g>
+
+    <g class="umbrella-drop">
+      <path class="shade" d="M 76 126 C 101 164, 144 184, 205 184 C 261 184, 310 166, 343 126 C 320 132, 304 120, 289 101 C 269 112, 248 106, 225 83 C 207 102, 181 103, 158 84 C 143 106, 119 113, 96 99 C 96 112, 89 122, 76 126 Z"/>
+
+      <path class="ink" d="M 74 126 C 101 165, 145 185, 204 185 C 263 185, 312 166, 344 126"/>
+      <path class="ink" d="M 74 126 C 88 118, 96 107, 96 96 C 116 112, 142 105, 158 82 C 183 104, 209 101, 226 82 C 247 104, 268 111, 289 100 C 302 120, 322 132, 344 126"/>
+
+      <path class="ink" d="M 96 142 C 110 163, 128 175, 151 181"/>
+      <path class="ink" d="M 151 181 C 168 159, 185 147, 205 138"/>
+      <path class="ink" d="M 205 138 C 225 153, 242 166, 259 181"/>
+      <path class="ink" d="M 259 181 C 286 171, 307 156, 326 137"/>
+
+      <path class="thin" d="M 207 144 C 193 122, 177 101, 158 82"/>
+      <path class="thin" d="M 207 144 C 211 122, 218 101, 226 82"/>
+      <path class="thin" d="M 207 144 C 234 127, 262 113, 289 100"/>
+      <path class="thin" d="M 207 144 C 172 132, 135 119, 96 96"/>
+      <path class="thin" d="M 207 144 C 249 142, 294 137, 344 126"/>
+      <path class="thin" d="M 207 144 C 166 148, 122 143, 74 126"/>
+
+      <path class="ink" d="M 196 146 C 203 139, 211 139, 216 146 C 210 153, 202 154, 196 146"/>
+      <path class="ink" d="M 207 143 C 218 101, 226 62, 237 24"/>
+      <path class="ink" d="M 237 24 C 242 7, 259 2, 270 13"/>
+      <path class="ink" d="M 270 13 C 278 22, 274 38, 262 35"/>
+      <path class="ink" d="M 262 35 C 264 27, 260 20, 253 19"/>
+    </g>
+  </g>
+</svg>

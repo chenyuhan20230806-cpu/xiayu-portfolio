@@ -1,0 +1,124 @@
+.sticker-peel-draggable {
+  position: absolute;
+  cursor: grab;
+  width: var(--sticker-width, 100%);
+  transform: translateZ(0);
+  touch-action: pan-y;
+  z-index: 2;
+}
+
+.sticker-peel-draggable:active {
+  cursor: grabbing;
+}
+
+.sticker-peel-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.sticker-peel-container {
+  position: relative;
+  width: 100%;
+  transform: rotate(var(--peel-direction));
+  transform-origin: center;
+}
+
+.sticker-peel-container * {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.sticker-peel-main {
+  clip-path: polygon(
+    calc(-1 * var(--sticker-p)) calc(-1 * var(--sticker-p)),
+    calc(100% + var(--sticker-p)) calc(-1 * var(--sticker-p)),
+    calc(100% + var(--sticker-p)) calc(100% + var(--sticker-p)),
+    calc(-1 * var(--sticker-p)) calc(100% + var(--sticker-p))
+  );
+  transition: clip-path 0.55s ease-out;
+}
+
+.sticker-peel-main > *,
+.sticker-peel-flap > * {
+  transform: rotate(calc(-1 * var(--peel-direction)));
+}
+
+.sticker-peel-image,
+.sticker-peel-flap-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  transform: rotate(var(--sticker-rotate));
+}
+
+.sticker-peel-container:hover .sticker-peel-main,
+.sticker-peel-container.touch-active .sticker-peel-main {
+  clip-path: polygon(
+    calc(-1 * var(--sticker-p)) var(--sticker-peelback-hover),
+    calc(100% + var(--sticker-p)) var(--sticker-peelback-hover),
+    calc(100% + var(--sticker-p)) calc(100% + var(--sticker-p)),
+    calc(-1 * var(--sticker-p)) calc(100% + var(--sticker-p))
+  );
+}
+
+.sticker-peel-container:active .sticker-peel-main {
+  clip-path: polygon(
+    calc(-1 * var(--sticker-p)) var(--sticker-peelback-active),
+    calc(100% + var(--sticker-p)) var(--sticker-peelback-active),
+    calc(100% + var(--sticker-p)) calc(100% + var(--sticker-p)),
+    calc(-1 * var(--sticker-p)) calc(100% + var(--sticker-p))
+  );
+}
+
+.sticker-peel-flap {
+  position: absolute;
+  top: calc(-100% - 2 * var(--sticker-p));
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  clip-path: polygon(
+    calc(-1 * var(--sticker-p)) calc(-1 * var(--sticker-p)),
+    calc(100% + var(--sticker-p)) calc(-1 * var(--sticker-p)),
+    calc(100% + var(--sticker-p)) calc(-1 * var(--sticker-p)),
+    calc(-1 * var(--sticker-p)) calc(-1 * var(--sticker-p))
+  );
+  transform: scaleY(-1);
+  transform-origin: center;
+  transition: top 0.55s ease-out, clip-path 0.55s ease-out;
+}
+
+.sticker-peel-container:hover .sticker-peel-flap,
+.sticker-peel-container.touch-active .sticker-peel-flap {
+  top: calc(-100% + 2 * var(--sticker-peelback-hover) - 1px);
+  clip-path: polygon(
+    calc(-1 * var(--sticker-p)) calc(-1 * var(--sticker-p)),
+    calc(100% + var(--sticker-p)) calc(-1 * var(--sticker-p)),
+    calc(100% + var(--sticker-p)) var(--sticker-peelback-hover),
+    calc(-1 * var(--sticker-p)) var(--sticker-peelback-hover)
+  );
+}
+
+.sticker-peel-container:active .sticker-peel-flap {
+  top: calc(-100% + 2 * var(--sticker-peelback-active) - 1px);
+  clip-path: polygon(
+    calc(-1 * var(--sticker-p)) calc(-1 * var(--sticker-p)),
+    calc(100% + var(--sticker-p)) calc(-1 * var(--sticker-p)),
+    calc(100% + var(--sticker-p)) var(--sticker-peelback-active),
+    calc(-1 * var(--sticker-p)) var(--sticker-peelback-active)
+  );
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .sticker-peel-draggable {
+    cursor: default;
+  }
+
+  .sticker-peel-container {
+    touch-action: pan-y;
+  }
+}

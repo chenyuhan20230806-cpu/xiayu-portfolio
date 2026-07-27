@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="250" viewBox="0 0 1080 250">
+  <defs>
+    <filter id="wobble" x="-8%" y="-10%" width="116%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.031 0.092" numOctaves="2" seed="427"/>
+      <feDisplacementMap in="SourceGraphic" scale="5.2"/>
+    </filter>
+  </defs>
+
+  <rect width="1080" height="250" fill="#fff"/>
+  <style>
+    .zh {
+      fill: #101010;
+      font-family: "幼圆", "YouYuan", "Noto Sans SC", sans-serif;
+      font-size: 156px;
+      font-weight: 400;
+      filter: url(#wobble);
+    }
+  </style>
+
+  <g class="zh">
+    <text x="28" y="176" transform="rotate(-6 105 120) skewX(-2) scale(0.96 1.04)">&#x516C;</text>
+    <text x="187" y="169" transform="rotate(4 264 120) skewX(2) scale(1.03 0.98)">&#x4F17;</text>
+    <text x="348" y="177" transform="rotate(-5 425 120) skewX(-1) scale(0.98 1.05)">&#x53F7;</text>
+    <text x="507" y="170" transform="rotate(6 585 120) skewX(2) scale(1.02 0.96)">&#x957F;</text>
+    <text x="669" y="176" transform="rotate(-4 747 120) skewX(-2) scale(0.97 1.03)">&#x56FE;</text>
+    <text x="830" y="170" transform="rotate(7 908 120) skewX(1) scale(1.04 0.98)">&#x6587;</text>
+  </g>
+</svg>

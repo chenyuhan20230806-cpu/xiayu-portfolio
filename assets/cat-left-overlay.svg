@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="260" viewBox="0 0 260 260">
+  <style>
+    .line {
+      fill: none;
+      stroke: #101010;
+      stroke-width: 10;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .fill {
+      fill: #ffffff;
+      stroke: #101010;
+      stroke-width: 10;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .patch {
+      fill: #d8a073;
+      stroke: none;
+      opacity: 0.92;
+    }
+    .dot {
+      fill: #101010;
+      stroke: none;
+    }
+  </style>
+
+  <path class="fill" d="M83 172 C66 155, 57 136, 55 110 C53 81, 63 54, 86 36 C99 25, 117 20, 139 22 C166 24, 186 36, 201 57 C214 76, 219 98, 216 123 C214 148, 202 169, 181 186 C162 201, 140 208, 113 207 C102 206, 92 201, 83 172 Z"/>
+  <path class="line" d="M92 35 C82 16, 81 7, 87 5 C95 4, 99 15, 102 33"/>
+  <path class="line" d="M170 39 C178 18, 183 8, 191 10 C197 14, 194 24, 183 43"/>
+
+  <path class="patch" d="M92 55 C104 43, 123 39, 137 42 C132 56, 118 66, 98 68 C93 64, 91 60, 92 55 Z"/>
+  <path class="patch" d="M74 144 C77 128, 86 118, 102 114 C105 127, 104 142, 95 154 C83 154, 77 151, 74 144 Z"/>
+  <path class="patch" d="M118 198 C126 190, 139 188, 148 198 C146 210, 144 220, 139 229 C128 229, 121 220, 118 198 Z"/>
+  <path class="patch" d="M157 198 C166 190, 180 188, 188 198 C186 211, 183 221, 178 230 C167 229, 160 220, 157 198 Z"/>
+
+  <path class="line" d="M87 85 C95 72, 108 66, 126 65"/>
+  <path class="line" d="M137 64 C154 65, 168 71, 177 83"/>
+  <circle class="dot" cx="114" cy="91" r="6"/>
+  <circle class="dot" cx="150" cy="91" r="6"/>
+  <path class="line" d="M126 106 C131 102, 136 102, 140 106"/>
+  <path class="line" d="M117 119 C127 126, 139 126, 149 118"/>
+
+  <path class="line" d="M79 104 C61 123, 54 142, 55 167"/>
+  <path class="line" d="M55 167 C59 183, 70 194, 87 201"/>
+  <path class="line" d="M180 104 C200 122, 211 143, 214 172"/>
+
+  <path class="line" d="M92 202 C92 220, 91 233, 89 248"/>
+  <path class="line" d="M120 205 C119 220, 119 233, 120 247"/>
+  <path class="line" d="M170 203 C182 214, 192 226, 201 241"/>
+  <path class="line" d="M194 181 C207 177, 216 183, 223 194"/>
+  <path class="line" d="M58 166 C42 169, 28 176, 15 187"/>
+
+  <path class="line" d="M68 115 C52 112, 40 104, 31 91"/>
+  <path class="line" d="M57 126 C40 126, 27 122, 15 113"/>
+  <path class="line" d="M189 114 C205 110, 219 102, 231 90"/>
+  <path class="line" d="M201 126 C218 126, 233 123, 246 117"/>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "project_id": "appgprj_6a67a256dde4819196a1792de1bea286",
+  "framework": "vite",
+  "build_command": "npm run build",
+  "output_dir": "dist"
+}

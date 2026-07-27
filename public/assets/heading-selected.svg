@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430">
+  <defs>
+    <filter id="wobble" x="-10%" y="-12%" width="120%" height="124%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.028 0.076" numOctaves="2" seed="173"/>
+      <feDisplacementMap in="SourceGraphic" scale="3.8"/>
+    </filter>
+  </defs>
+  <style>
+    .en, .zh {
+      fill: none;
+      stroke: #101010;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      filter: url(#wobble);
+    }
+    .en { stroke-width: 5.2; }
+    .zh { stroke-width: 6.8; }
+  </style>
+
+  <g class="en" transform="translate(68 62)">
+    <g transform="rotate(-7)">
+      <path d="M 60 2 C 42 -12, 13 -8, 8 10 C 3 27, 24 35, 41 39 C 66 45, 70 66, 47 78 C 25 89, 5 79, -3 62"/>
+    </g>
+    <g transform="translate(78 11) rotate(5)">
+      <path d="M 7 38 C 19 17, 50 16, 61 34 C 66 43, 60 50, 43 51 C 28 51, 17 51, 4 51 C 8 73, 33 83, 55 70"/>
+    </g>
+    <g transform="translate(154 -3) rotate(-3)">
+      <path d="M 18 -15 C 14 18, 16 50, 12 83"/>
+      <path d="M 12 83 C 24 78, 38 78, 49 81"/>
+    </g>
+    <g transform="translate(206 12) rotate(7)">
+      <path d="M 7 38 C 19 17, 50 16, 61 34 C 66 43, 60 50, 43 51 C 28 51, 17 51, 4 51 C 8 73, 33 83, 55 70"/>
+    </g>
+    <g transform="translate(286 15) rotate(-5)">
+      <path d="M 60 25 C 48 9, 20 13, 8 35 C -5 61, 16 84, 43 80 C 55 78, 64 70, 70 60"/>
+    </g>
+    <g transform="translate(362 -1) rotate(5)">
+      <path d="M 33 -14 C 28 18, 32 53, 27 86"/>
+      <path d="M 12 21 C 35 16, 59 18, 82 20"/>
+    </g>
+    <g transform="translate(438 10) rotate(-6)">
+      <path d="M 7 38 C 19 17, 50 16, 61 34 C 66 43, 60 50, 43 51 C 28 51, 17 51, 4 51 C 8 73, 33 83, 55 70"/>
+    </g>
+    <g transform="translate(514 0) rotate(4)">
+      <path d="M 63 -16 C 58 18, 62 51, 57 84"/>
+      <path d="M 57 30 C 42 15, 14 20, 6 42 C -3 69, 20 90, 46 80 C 59 75, 64 61, 57 30"/>
+    </g>
+  </g>
+
+  <g class="zh" transform="translate(54 188)">
+    <g transform="rotate(-2)">
+      <path d="M 47 72 C 39 59, 34 48, 30 36"/>
+      <path d="M 88 72 C 96 58, 102 47, 107 35"/>
+      <path d="M 25 86 C 52 80, 83 84, 111 79"/>
+      <path d="M 68 48 C 66 88, 67 128, 64 174"/>
+      <path d="M 66 92 C 54 112, 40 130, 22 146"/>
+      <path d="M 70 94 C 84 111, 98 126, 116 139"/>
+      <path d="M 140 24 C 169 18, 199 22, 229 18"/>
+      <path d="M 180 8 C 177 42, 179 75, 176 107"/>
+      <path d="M 134 56 C 164 51, 198 55, 230 50"/>
+      <path d="M 127 86 C 160 81, 199 85, 236 79"/>
+      <path d="M 153 111 C 180 107, 210 110, 233 113"/>
+      <path d="M 153 111 C 149 139, 151 164, 148 191"/>
+      <path d="M 233 113 C 237 140, 235 165, 231 191"/>
+      <path d="M 154 143 C 178 139, 207 142, 232 139"/>
+      <path d="M 151 169 C 175 165, 204 168, 231 165"/>
+    </g>
+
+    <g transform="translate(238 2) rotate(3)">
+      <path d="M 43 19 C 56 30, 66 41, 73 55"/>
+      <path d="M 23 78 C 45 73, 65 75, 86 72"/>
+      <path d="M 58 75 C 50 101, 42 121, 32 140"/>
+      <path d="M 32 140 C 58 156, 98 166, 194 160"/>
+      <path d="M 134 20 C 122 39, 110 54, 96 66"/>
+      <path d="M 104 60 C 134 55, 167 57, 198 53"/>
+      <path d="M 151 28 C 149 58, 150 83, 148 106"/>
+      <path d="M 95 95 C 127 90, 165 94, 203 88"/>
+      <path d="M 130 96 C 127 122, 119 144, 100 158"/>
+      <path d="M 163 94 C 160 118, 163 142, 183 156"/>
+      <path d="M 183 156 C 195 151, 203 145, 211 136"/>
+    </g>
+
+    <g transform="translate(450 1) rotate(-2)">
+      <path d="M 44 17 C 34 47, 19 81, 3 111"/>
+      <path d="M 39 61 C 36 101, 42 139, 34 187"/>
+      <path d="M 98 18 C 85 50, 72 78, 58 101"/>
+      <path d="M 76 63 C 101 56, 141 61, 174 54"/>
+      <path d="M 111 58 C 109 90, 113 134, 105 188"/>
+      <path d="M 74 101 C 96 95, 130 99, 158 93"/>
+      <path d="M 73 140 C 101 133, 137 140, 167 132"/>
+    </g>
+
+    <g transform="translate(642 28) rotate(3) scale(0.78)">
+      <path d="M 54 16 C 83 9, 122 16, 150 18"/>
+      <path d="M 52 17 C 47 48, 52 79, 50 107"/>
+      <path d="M 149 20 C 153 50, 149 83, 142 107"/>
+      <path d="M 51 108 C 82 101, 114 104, 142 104"/>
+      <path d="M 2 137 C 31 130, 61 134, 91 134"/>
+      <path d="M 3 137 C -1 157, 3 181, 1 205"/>
+      <path d="M 91 135 C 96 154, 94 183, 89 205"/>
+      <path d="M 1 205 C 31 199, 61 203, 89 202"/>
+      <path d="M 133 124 C 160 120, 193 125, 221 130"/>
+      <path d="M 133 126 C 129 151, 134 177, 135 202"/>
+      <path d="M 221 131 C 226 155, 223 181, 218 201"/>
+      <path d="M 136 203 C 161 198, 190 202, 218 200"/>
+    </g>
+  </g>
+</svg>

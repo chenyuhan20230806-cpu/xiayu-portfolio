@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="300" viewBox="0 0 320 300">
+  <defs>
+    <filter id="scratch" x="-14%" y="-14%" width="128%" height="128%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.052 0.12" numOctaves="2" seed="117"/>
+      <feDisplacementMap in="SourceGraphic" scale="3.8"/>
+    </filter>
+  </defs>
+  <style>
+    .line {
+      fill: none;
+      stroke: #101010;
+      stroke-width: 8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      filter: url(#scratch);
+    }
+    .thin {
+      fill: none;
+      stroke: #101010;
+      stroke-width: 6.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      filter: url(#scratch);
+    }
+  </style>
+
+  <!-- cloud -->
+  <g transform="translate(18 18)">
+    <path class="line" d="M 68 145
+      C 47 141, 36 122, 41 101
+      C 46 80, 64 70, 82 73
+      C 91 48, 113 35, 139 42
+      C 159 18, 198 21, 215 51
+      C 240 50, 262 70, 267 98
+      C 272 128, 252 154, 220 158
+      C 190 165, 161 160, 137 159
+      C 111 159, 87 154, 68 145"/>
+
+    <!-- cloud underside wobble -->
+    <path class="thin" d="M 87 151 C 104 163, 125 157, 139 160"/>
+    <path class="thin" d="M 143 160 C 158 170, 177 163, 190 160"/>
+
+    <!-- rain drops -->
+    <path class="line" d="M 82 188 C 76 205, 70 219, 64 236"/>
+    <path class="line" d="M 129 184 C 127 204, 126 222, 124 243"/>
+    <path class="line" d="M 181 185 C 187 204, 193 222, 199 241"/>
+    <path class="line" d="M 228 176 C 242 190, 254 204, 266 219"/>
+
+    <!-- small loose rain marks -->
+    <path class="thin" d="M 36 182 C 29 192, 22 203, 16 214"/>
+    <path class="thin" d="M 281 141 C 294 141, 305 140, 314 139"/>
+    <path class="thin" d="M 55 236 C 50 249, 46 260, 41 271"/>
+    <path class="thin" d="M 220 248 C 224 260, 227 271, 230 282"/>
+  </g>
+</svg>

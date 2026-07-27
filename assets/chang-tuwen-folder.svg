@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="300" viewBox="0 0 420 300" role="img" aria-label="长图文">
+  <defs>
+    <filter id="wobble" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.032 0.09" numOctaves="2" seed="23"/>
+      <feDisplacementMap in="SourceGraphic" scale="2.6"/>
+    </filter>
+
+    <pattern id="crayon" width="28" height="28" patternUnits="userSpaceOnUse">
+      <rect width="28" height="28" fill="#9bd8f6"/>
+      <path d="M -6 23 C 6 18, 19 15, 34 10" stroke="#6fbde5" stroke-width="2.2" opacity="0.45" fill="none"/>
+      <path d="M -4 8 C 9 5, 18 1, 32 -4" stroke="#d7f2ff" stroke-width="1.8" opacity="0.38" fill="none"/>
+      <path d="M 3 31 C 13 25, 22 20, 31 17" stroke="#5caed7" stroke-width="1.3" opacity="0.28" fill="none"/>
+    </pattern>
+
+    <filter id="paper-noise" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="31"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.14"/>
+      </feComponentTransfer>
+      <feBlend in="SourceGraphic" mode="multiply"/>
+    </filter>
+  </defs>
+
+  <rect width="420" height="300" fill="#fff"/>
+
+  <g transform="translate(43 54)" filter="url(#paper-noise)">
+    <path
+      d="M 9 49
+         C 11 36, 8 24, 14 17
+         C 31 11, 64 19, 78 16
+         C 87 14, 86 25, 96 27
+         C 154 28, 223 21, 319 25
+         C 326 28, 327 42, 326 61
+         C 330 89, 329 126, 327 181
+         C 281 184, 238 181, 196 184
+         C 140 188, 84 184, 17 181
+         C 8 144, 6 94, 9 49 Z"
+      fill="url(#crayon)"
+      stroke="#111"
+      stroke-width="4.6"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      filter="url(#wobble)"
+    />
+
+    <path
+      d="M 18 48
+         C 78 54, 134 51, 196 50
+         C 242 49, 285 50, 323 47"
+      fill="none"
+      stroke="#111"
+      stroke-width="3.6"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      opacity="0.9"
+      filter="url(#wobble)"
+    />
+
+    <text
+      x="168"
+      y="126"
+      text-anchor="middle"
+      dominant-baseline="middle"
+      font-family="'Aa字体管家湾湾体','AaZiTiGuanJiaWanWanTi','AaWanWanTi','Microsoft YaHei',sans-serif"
+      font-size="43"
+      font-weight="400"
+      letter-spacing="2"
+      fill="#111"
+      transform="rotate(-1.5 168 126)"
+    >长图文</text>
+  </g>
+</svg>

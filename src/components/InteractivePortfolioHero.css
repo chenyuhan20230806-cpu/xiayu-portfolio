@@ -1,0 +1,115 @@
+.orbit-component {
+  --orbit-background: #ffffff;
+  --pointer-x: 0;
+  --pointer-y: 0;
+  position: relative;
+  width: 100%;
+  margin-inline: auto;
+  height: calc(100svh - 108px);
+  min-height: 520px;
+  overflow: hidden;
+  background: var(--orbit-background);
+  perspective: 1200px;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+
+.orbit-component.is-dragging {
+  cursor: grabbing;
+}
+
+.orbit-scene {
+  position: absolute;
+  inset: -16% 0 16%;
+  transform-style: preserve-3d;
+  transform: rotateX(calc(var(--pointer-y) * -2.8deg)) rotateY(calc(var(--pointer-x) * 3.6deg));
+  transition: transform 700ms cubic-bezier(.2, .7, .2, 1);
+}
+
+.orbit-card {
+  position: absolute;
+  top: 56%;
+  left: 50%;
+  width: clamp(94px, 8.7vw, 150px);
+  aspect-ratio: 3 / 4;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  overflow: visible;
+  transform-origin: center;
+  transform-style: preserve-3d;
+  will-change: transform, filter;
+}
+
+.orbit-card-motion {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: inherit;
+  background: #050505;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08);
+  opacity: 0;
+  transform-origin: center;
+  will-change: transform, opacity;
+}
+
+.orbit-card-motion > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: inherit;
+}
+
+.orbit-center-image {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  z-index: 1;
+  width: clamp(320px, 52vw, 900px);
+  max-width: 78vw;
+  max-height: 34svh;
+  object-fit: contain;
+  object-position: center;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.orbit-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: none;
+  transform: translateZ(1px);
+  pointer-events: none;
+}
+
+@media (max-width: 720px) {
+  .orbit-component {
+    height: calc(100svh - 86px);
+    min-height: 460px;
+  }
+
+  .orbit-scene {
+    transform: none;
+  }
+
+  .orbit-card {
+    width: clamp(72px, 22vw, 104px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbit-scene {
+    transition-duration: .01ms;
+  }
+
+  .orbit-card-motion {
+    opacity: 1;
+    transform: none;
+  }
+}

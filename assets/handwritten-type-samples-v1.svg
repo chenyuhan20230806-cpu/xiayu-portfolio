@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="820" viewBox="0 0 1180 820">
+  <defs>
+    <filter id="wobble" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.022 0.064" numOctaves="2" seed="29"/>
+      <feDisplacementMap in="SourceGraphic" scale="3"/>
+    </filter>
+  </defs>
+  <rect width="1180" height="820" fill="#fff"/>
+  <style>
+    .ink {
+      fill: none;
+      stroke: #101010;
+      stroke-width: 7.1;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      filter: url(#wobble);
+    }
+    .latin {
+      fill: none;
+      stroke: #101010;
+      stroke-width: 5.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      filter: url(#wobble);
+    }
+  </style>
+
+  <!-- portfolio -->
+  <g class="latin" transform="translate(145 115)">
+    <path d="M 4 64 C 2 29 5 2 9 -25"/>
+    <path d="M 10 -23 C 30 -31 60 -26 65 -8 C 71 15 45 24 11 19"/>
+    <path d="M 13 22 C 28 14 54 16 66 32 C 81 53 62 76 31 73 C 14 71 7 62 4 55"/>
+
+    <path d="M 104 28 C 116 7 149 8 161 26 C 176 49 157 76 127 74 C 103 72 92 48 104 28"/>
+
+    <path d="M 205 70 C 202 38 205 15 210 -4"/>
+    <path d="M 211 12 C 221 -2 238 -9 253 -4"/>
+
+    <path d="M 291 69 C 287 34 289 2 294 -29"/>
+    <path d="M 274 3 C 293 0 316 1 333 4"/>
+
+    <path d="M 371 71 C 367 33 371 -5 376 -34"/>
+    <path d="M 363 -5 C 382 -8 401 -8 421 -4"/>
+    <path d="M 372 22 C 389 18 408 19 426 22"/>
+
+    <path d="M 458 27 C 471 6 506 7 518 26 C 533 49 514 76 484 74 C 459 72 446 48 458 27"/>
+
+    <path d="M 562 69 C 558 31 563 -5 567 -35"/>
+    <path d="M 556 70 C 574 68 592 69 608 71"/>
+
+    <path d="M 646 -22 C 654 -26 662 -25 668 -20"/>
+    <path d="M 659 10 C 656 30 655 51 653 71"/>
+
+    <path d="M 704 28 C 716 8 751 8 763 27 C 778 50 759 76 728 74 C 704 72 692 49 704 28"/>
+  </g>
+
+  <!-- 喜欢 -->
+  <g class="ink" transform="translate(205 252)">
+    <!-- 喜 -->
+    <g transform="rotate(-3)">
+      <path d="M 55 11 C 82 7 116 10 148 8"/>
+      <path d="M 99 -4 C 96 16 96 35 95 52"/>
+      <path d="M 61 47 C 88 43 124 47 153 44"/>
+      <path d="M 75 73 C 100 70 129 72 151 69"/>
+      <path d="M 67 99 C 97 95 130 99 159 95"/>
+      <path d="M 50 124 C 84 120 128 124 170 119"/>
+      <path d="M 65 145 C 93 141 134 144 157 143"/>
+      <path d="M 64 144 C 62 163 64 184 63 201"/>
+      <path d="M 158 144 C 161 163 158 184 154 199"/>
+      <path d="M 64 201 C 91 197 128 201 154 198"/>
+    </g>
+
+    <!-- 欢 -->
+    <g transform="translate(188 -4) rotate(2)">
+      <path d="M 13 36 C 42 30 72 31 99 34"/>
+      <path d="M 28 35 C 38 70 55 98 82 122"/>
+      <path d="M 91 36 C 77 82 53 124 13 162"/>
+      <path d="M 46 88 C 65 101 83 115 104 138"/>
+
+      <path d="M 145 14 C 133 45 119 70 102 93"/>
+      <path d="M 135 49 C 158 44 184 46 208 43"/>
+      <path d="M 170 50 C 166 90 158 126 133 164"/>
+      <path d="M 169 94 C 183 118 198 139 220 160"/>
+    </g>
+  </g>
+
+  <!-- 长图文 -->
+  <g class="ink" transform="translate(120 455)">
+    <!-- 长 -->
+    <g transform="rotate(2)">
+      <path d="M 76 13 C 67 49 64 88 62 132"/>
+      <path d="M 38 52 C 75 48 118 50 158 44"/>
+      <path d="M 65 84 C 95 98 126 113 157 134"/>
+      <path d="M 64 84 C 48 111 30 134 8 156"/>
+      <path d="M 104 99 C 119 84 133 68 148 48"/>
+    </g>
+
+    <!-- 图 -->
+    <g transform="translate(178 -6) rotate(-2)">
+      <path d="M 32 25 C 71 19 118 23 156 22"/>
+      <path d="M 31 25 C 27 71 32 118 30 164"/>
+      <path d="M 156 23 C 162 68 158 120 153 164"/>
+      <path d="M 31 165 C 71 159 115 164 153 161"/>
+      <path d="M 71 59 C 92 56 118 59 137 57"/>
+      <path d="M 82 58 C 96 78 112 91 132 104"/>
+      <path d="M 133 57 C 116 85 96 108 70 128"/>
+      <path d="M 89 121 C 102 127 114 136 128 147"/>
+    </g>
+
+    <!-- 文 -->
+    <g transform="translate(372 -2) rotate(3)">
+      <path d="M 83 13 C 91 24 97 35 102 48"/>
+      <path d="M 31 63 C 68 57 118 62 164 56"/>
+      <path d="M 54 74 C 74 109 105 135 155 158"/>
+      <path d="M 137 68 C 113 110 82 141 33 164"/>
+    </g>
+  </g>
+
+  <!-- 设计 -->
+  <g class="ink" transform="translate(650 455)">
+    <!-- 设 -->
+    <g transform="rotate(-3)">
+      <path d="M 28 18 C 42 28 54 39 64 53"/>
+      <path d="M 15 83 C 35 78 55 80 76 78"/>
+      <path d="M 47 82 C 44 112 44 139 42 169"/>
+      <path d="M 42 169 C 59 157 75 146 91 132"/>
+
+      <path d="M 124 22 C 149 18 177 20 199 23"/>
+      <path d="M 124 23 C 122 52 117 75 103 94"/>
+      <path d="M 199 24 C 199 50 203 74 218 92"/>
+      <path d="M 108 105 C 135 100 171 103 201 101"/>
+      <path d="M 122 106 C 138 129 161 148 204 166"/>
+      <path d="M 193 103 C 171 134 144 154 104 170"/>
+    </g>
+
+    <!-- 计 -->
+    <g transform="translate(220 2) rotate(2)">
+      <path d="M 27 17 C 40 28 52 39 62 53"/>
+      <path d="M 13 84 C 34 79 54 81 74 79"/>
+      <path d="M 45 81 C 42 113 43 141 39 170"/>
+      <path d="M 40 170 C 57 158 73 147 91 132"/>
+
+      <path d="M 118 74 C 153 70 190 72 224 67"/>
+      <path d="M 171 18 C 168 61 170 116 166 180"/>
+    </g>
+  </g>
+
+  <!-- 关于我 -->
+  <g class="ink" transform="translate(235 660)">
+    <!-- 关 -->
+    <g transform="rotate(3)">
+      <path d="M 56 22 C 65 37 73 51 80 68"/>
+      <path d="M 134 18 C 124 38 113 55 101 69"/>
+      <path d="M 34 77 C 70 73 120 77 162 70"/>
+      <path d="M 96 74 C 94 109 82 138 46 166"/>
+      <path d="M 98 88 C 115 123 140 145 173 163"/>
+    </g>
+
+    <!-- 于 -->
+    <g transform="translate(198 -4) rotate(-2)">
+      <path d="M 31 31 C 70 26 120 29 161 25"/>
+      <path d="M 48 82 C 82 77 119 80 149 76"/>
+      <path d="M 101 30 C 101 72 100 118 96 169"/>
+      <path d="M 67 137 C 80 149 91 159 96 169"/>
+    </g>
+
+    <!-- 我 -->
+    <g transform="translate(390 -9) rotate(2)">
+      <path d="M 54 28 C 86 24 126 23 164 20"/>
+      <path d="M 92 7 C 91 57 91 119 87 171"/>
+      <path d="M 24 78 C 68 72 129 72 190 65"/>
+      <path d="M 151 19 C 164 31 175 43 184 55"/>
+      <path d="M 119 69 C 130 108 151 142 188 164"/>
+      <path d="M 172 97 C 153 125 128 149 96 169"/>
+      <path d="M 53 113 C 42 130 29 144 15 157"/>
+    </g>
+  </g>
+</svg>
